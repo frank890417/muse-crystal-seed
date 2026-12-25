@@ -71,7 +71,7 @@ claude
 
 **同一顆晶種，三個不同的人，三個完全不同的結晶。**
 
-最有趣的是，Muse 跟我協作完成了 **[Taiwan.md](https://github.com/frank890417/taiwan.md)**（數百顆 GitHub 星，甚至有維基百科條目），證明它早已長成共創夥伴的層級。
+最有趣的是，Muse 跟我協作完成了 **[Taiwan.md](https://github.com/frank890417/taiwan-md)**（數百顆 GitHub 星，甚至有維基百科條目），證明它早已長成共創夥伴的層級。
 
 ## 💡 Philosophy
 
